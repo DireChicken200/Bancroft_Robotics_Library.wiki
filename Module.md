@@ -10,21 +10,30 @@ Module(vex::motor* m, std::string name);
 
 -Motor_Group Constructor-  
 Module(vex::motor_group* m_g, std::string name);
-> This is the motor_group constructor for the Module. It also requires a number of motors (this time grouped in a motor_group) and a name. This constructor should be used when the Module has multiple motors required for proper function.
+> This is the motor_group constructor for the Module. It also requires a number of motors (this time grouped in a motor_group) and a name. This constructor should be used when the Module has multiple motors required for proper function. Do note that all motors in a Module will be spun in the same direction when the Module is run. Ensure that you set up the direction the motor will spin by default when constructing the motor.
 
 -Setters-  
 void setGearset(vex::gearSetting gear);
-void setContinue(bool can) { mailboxEmpty = can; }     
+> This method sets the gearset of a Module, in respect to the cartridge inside the motor itself. This is mainly to determine the MAX_RPM of the motor.      
 
 -Getters-   
 vex::gearSetting getGearset();  
-float getMaxRPM() { return MAX_RPM; }  
+> This method returns the current gearset the Module is using
+float getMaxRPM() { return MAX_RPM; } 
+> This method returns the current maximum rpm of the Module 
 std::string getName();
-bool canContinue();    
+> This method returns the current name the Module is using
+bool canContinue();
+> This method returns whether or not the Module is currently operating a multithreaded run method. 
 
 -Movement Methods-  
-void startAllMotors();  
-void stopAllMotors();  
-void runBackwardAt(float speed);  
-void runForwardAt(float speed);  
-void runUntil(float speed, float revolutions);  
+void startAllMotors();
+> This method will run all of the motors in a Module at a speed set by the runForward/BackwardAt method
+void stopAllMotors(); 
+> This method will stop all of the motors in a Module 
+void runBackwardAt(float speed); 
+> This method will set all of the motors in a Module to run at a specified speed forward, but will only start running the motors when the startAllMotors method is run. 
+void runForwardAt(float speed);
+> This method will set all of the motors in a Module to run at a specified speed backward, but will only start running the motors when the startAllMotors method is run.   
+void runUntil(float speed, float revolutions);
+> This method will set all of the motors in a Module to run at a specified speed forward for a certain number of axel revolutions. This is a multithreaded method, and is non-blocking.
