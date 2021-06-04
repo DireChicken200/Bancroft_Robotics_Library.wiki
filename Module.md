@@ -1,7 +1,8 @@
-This is the documentation page for the Module class in the Bancroft Library
+This is the documentation page for the Module class in the Bancroft Library, one of the more basic classes in this library. This class mostly exists for the ability to group 'modules' together in order to have them be possessed by the drive base they are a part of. This allows for the multithreading to work properly between each part of the drive base, modules included.  
 
 -Default Constructor-  
-Module(); 
+Module();
+> This is the default constructor for a Module. Using this will result in many nullptr errors, so I would advise against it. 
  
 -Motor Constructor-  
 Module(vex::motor* m, std::string name);  
