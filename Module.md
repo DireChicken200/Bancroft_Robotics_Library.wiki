@@ -1,12 +1,12 @@
 This is the documentation page for the Module class in the Bancroft Library
 
--Default Constructor-
+-Default Constructor-  
 Module(); 
  
--Motor Constructor- 
+-Motor Constructor-  
 Module(vex::motor* m, std::string name);  
 
--Motor_Group Constructor-
+-Motor_Group Constructor-  
 Module(vex::motor_group* m_g, std::string name);  
 
 -Setters-  
