@@ -1,1 +1,1 @@
-This
+This is the documentation page for the Module class in the Bancroft Library, one of the two drive base classes in this library.
