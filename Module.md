@@ -2,7 +2,7 @@ This is the documentation page for the Module class in the Bancroft Library, one
 
 -Default Constructor-  
 Module();
-> This is the default constructor for a Module. Using this will result in many nullptr errors, so I would advise against it. 
+> This is the default constructor for a Module. Using this will result in many nullptr errors, so I would advise against it. Its main purpose in existing is for initialization of important pieces within the library itself. 
  
 -Motor Constructor-  
 Module(vex::motor* m, std::string name);  
