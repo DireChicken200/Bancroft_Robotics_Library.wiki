@@ -1,1 +1,1 @@
-This is the documentation page for the Module class in the Bancroft Library, one of the two drive base classes in this library.
+This is the documentation page for the XDrive class in the Bancroft Library, one of the two drive base classes in this library. This class exists for drive bases that are built with four independent groupings of motors for the drive and all wheels tilted at PI/4 radians towards the center of the drive base. This class has multiple multithreaded methods that (should) work quite well.
