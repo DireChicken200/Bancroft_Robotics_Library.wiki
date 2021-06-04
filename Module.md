@@ -8,11 +8,15 @@ Module m;
  
 -Motor Constructor-  
 Module(vex::motor* m, std::string name);  
-> This is the single motor constructor for the Module. All modules must have some number of motors and a name. Remember the name of the Module and as it is the main way to find the Module when it is possessed by a drive base. This constructor should be used when you only have one motor needed for the module to work.    
+> This is the single motor constructor for the Module. All modules must have some number of motors and a name. Remember the name of the Module and as it is the main way to find the Module when it is possessed by a drive base. This constructor should be used when you only have one motor needed for the module to work.  
+Here is an example use of this constructor:   
+bancroft::Module m = new bancroft::Module(new vex::motor(PORT1, vex::gearSetting::ratio18_1, false), "Intake");    
 
 -Motor_Group Constructor-  
 Module(vex::motor_group* m_g, std::string name);
-> This is the motor_group constructor for the Module. It also requires a number of motors (this time grouped in a motor_group) and a name. This constructor should be used when the Module has multiple motors required for proper function. Do note that all motors in a Module will be spun in the same direction when the Module is run. Ensure that you set up the direction the motor will spin by default when constructing the motor.
+> This is the motor_group constructor for the Module. It also requires a number of motors (this time grouped in a motor_group) and a name. This constructor should be used when the Module has multiple motors required for proper function. Do note that all motors in a Module will be spun in the same direction when the Module is run. Ensure that you set up the direction the motor will spin by default when constructing the motor.  
+Here is an example use of this constructor:   
+bancroft::Module* m = new bancroft::Module(new vex::motor_group( *(new vex::motor(PORT1, vex::gearSetting::ratio18_1, false)), *(new vex::motor(PORT2, vex::gearSetting::ratio18_1))), "Intake");
 
 -Setters-  
 void setGearset(vex::gearSetting gear);
