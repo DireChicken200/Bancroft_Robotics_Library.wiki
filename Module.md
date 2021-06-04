@@ -10,7 +10,7 @@ Module m;
 Module(vex::motor* m, std::string name);  
 > This is the single motor constructor for the Module. All modules must have some number of motors and a name. Remember the name of the Module and as it is the main way to find the Module when it is possessed by a drive base. This constructor should be used when you only have one motor needed for the module to work.  
 Here is an example use of this constructor:   
-bancroft::Module m = new bancroft::Module(new vex::motor(PORT1, vex::gearSetting::ratio18_1, false), "Intake");    
+bancroft::Module* m = new bancroft::Module(new vex::motor(PORT1, vex::gearSetting::ratio18_1, false), "Intake");    
 
 -Motor_Group Constructor-  
 Module(vex::motor_group* m_g, std::string name);
