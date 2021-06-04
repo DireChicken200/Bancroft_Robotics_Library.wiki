@@ -12,7 +12,7 @@ Module(vex::motor_group* m_g, std::string name);
 bool canContinue();  
 void setContinue(bool can) { mailboxEmpty = can; }   
 
--Setters-
+-Setters-  
 void setGearset(vex::gearSetting gear);  
 
 -Getters-   
