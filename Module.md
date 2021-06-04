@@ -9,16 +9,15 @@ Module(vex::motor* m, std::string name);
 -Motor_Group Constructor-
 Module(vex::motor_group* m_g, std::string name);  
 
-bool canContinue();  
-void setContinue(bool can) { mailboxEmpty = can; }   
-
 -Setters-  
-void setGearset(vex::gearSetting gear);  
+void setGearset(vex::gearSetting gear);
+void setContinue(bool can) { mailboxEmpty = can; }     
 
 -Getters-   
 vex::gearSetting getGearset();  
 float getMaxRPM() { return MAX_RPM; }  
-std::string getName();  
+std::string getName();
+bool canContinue();    
 
 -Movement Methods-  
 void startAllMotors();  
