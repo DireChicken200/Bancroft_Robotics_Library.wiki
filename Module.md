@@ -6,9 +6,11 @@ Module();
  
 -Motor Constructor-  
 Module(vex::motor* m, std::string name);  
+> This is the single motor constructor for the Module. All modules must have some number of motors and a name. Remember the name of the Module and as it is the main way to find the Module when it is possessed by a drive base. This constructor should be used when you only have one motor needed for the module to work.    
 
 -Motor_Group Constructor-  
-Module(vex::motor_group* m_g, std::string name);  
+Module(vex::motor_group* m_g, std::string name);
+> This is the motor_group constructor for the Module. It also requires a number of motors (this time grouped in a motor_group) and a name. This constructor should be used when the Module has multiple motors required for proper function.
 
 -Setters-  
 void setGearset(vex::gearSetting gear);
